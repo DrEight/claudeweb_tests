@@ -1,0 +1,11 @@
+ItemId,ItemName,ItemType,ItemGroup,PrimaryVendorAccount,PurchPrice,SalesPrice,InventUnitId,Weight,Volume,ItemStatus,CreatedBy,CreatedDateTime,ModifiedBy,ModifiedDateTime
+ITEM-001,Laptop Computer,Item,COMP,V001,1500.00,2200.00,EA,2.5,0.015,Active,admin,2023-10-01 08:00:00,admin,2024-01-05 10:00:00
+ITEM-002,Wireless Mouse,Item,ACCS,V001,30.00,55.00,EA,0.15,0.002,Active,admin,2023-10-02 08:30:00,jsmith,2024-01-08 11:30:00
+ITEM-003,Office Chair,Item,FURN,V002,450.00,725.00,EA,18.5,0.850,Active,admin,2023-10-03 09:00:00,mjones,2024-01-10 14:00:00
+ITEM-004,Desk Lamp,Item,FURN,V002,65.00,110.00,EA,1.8,0.025,Active,admin,2023-10-04 09:30:00,rbaker,2024-01-12 15:30:00
+ITEM-005,Conference Table,Item,FURN,V003,2800.00,4200.00,EA,95.0,2.500,Active,admin,2023-10-05 10:00:00,swhite,2024-01-15 16:00:00
+ITEM-006,Whiteboard,Item,OFFC,V003,180.00,295.00,EA,12.0,0.150,Active,admin,2023-10-06 10:30:00,tgreen,2024-01-18 09:00:00
+ITEM-007,Monitor 27inch,Item,COMP,V001,400.00,650.00,EA,5.5,0.045,Active,admin,2023-10-08 11:00:00,kbrown,2024-01-20 10:30:00
+ITEM-008,Keyboard,Item,ACCS,V001,85.00,145.00,EA,0.8,0.008,Active,admin,2023-10-09 11:30:00,admin,2024-01-22 11:00:00
+ITEM-009,Printer Laser,Item,PRNT,V004,1600.00,2400.00,EA,22.0,0.125,Active,admin,2023-10-10 12:00:00,mjones,2024-01-25 13:00:00
+ITEM-010,Paper Ream,Item,SUPP,V003,5.00,9.00,BOX,2.5,0.012,Active,admin,2023-10-11 12:30:00,admin,2024-01-28 14:30:00

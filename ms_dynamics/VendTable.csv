@@ -1,0 +1,11 @@
+VendorAccount,VendorName,VendorGroup,Currency,PaymentTerms,PaymentMethod,TaxGroup,Phone,Email,VendorStatus,CreditLimit,CreatedBy,CreatedDateTime,ModifiedBy,ModifiedDateTime
+V001,Tech Solutions Inc,TECH,USD,Net30,Check,TAXDOM,555-0101,sales@techsolutions.com,Active,100000.00,admin,2023-11-01 08:00:00,admin,2024-01-10 10:30:00
+V002,Office Furniture Plus,FURN,USD,Net45,Wire,TAXDOM,555-0102,orders@officefurniture.com,Active,150000.00,admin,2023-11-02 09:00:00,jsmith,2024-01-12 11:45:00
+V003,Global Supplies Ltd,SUPP,EUR,Net30,CreditCard,TAXEU,555-0103,contact@globalsupplies.eu,Active,200000.00,admin,2023-11-03 10:00:00,mjones,2024-01-15 14:20:00
+V004,Print & Copy Services,PRINT,GBP,Net60,Wire,TAXUK,555-0104,info@printcopy.co.uk,Active,75000.00,admin,2023-11-05 11:00:00,rbaker,2024-01-18 09:15:00
+V005,Industrial Equipment Co,INDUS,USD,Net45,Check,TAXDOM,555-0105,sales@industrialeq.com,Active,250000.00,admin,2023-11-08 08:30:00,swhite,2024-01-20 15:00:00
+V006,Canadian Tech Distributors,TECH,CAD,Net30,CreditCard,TAXCA,555-0106,orders@cantech.ca,Active,125000.00,admin,2023-11-10 09:30:00,tgreen,2024-01-22 10:45:00
+V007,Premium Office Solutions,FURN,USD,Net45,Wire,TAXDOM,555-0107,contact@premiumoffice.com,Active,180000.00,admin,2023-11-12 10:30:00,kbrown,2024-01-25 13:30:00
+V008,Electronics Wholesale,ELEC,USD,Net30,Check,TAXDOM,555-0108,sales@elecwholesale.com,Active,300000.00,admin,2023-11-15 11:00:00,admin,2024-01-28 16:00:00
+V009,European Office Supplies,SUPP,EUR,Net60,Wire,TAXEU,555-0109,info@eurooffice.eu,Active,150000.00,admin,2023-11-18 08:45:00,mjones,2024-02-01 09:30:00
+V010,Asia Pacific Trading,TRADE,USD,Net45,CreditCard,TAXFOR,555-0110,orders@aptrading.com,Active,220000.00,admin,2023-11-20 09:15:00,admin,2024-02-05 11:00:00

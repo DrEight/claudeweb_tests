@@ -1,0 +1,11 @@
+VendorAccount,AddressType,Address1,Address2,City,State,ZipCode,CountryRegion,IsPrimary,CreatedBy,CreatedDateTime,ModifiedBy,ModifiedDateTime
+V001,Business,1234 Tech Drive,Suite 100,San Francisco,CA,94105,USA,Yes,admin,2023-11-01 08:00:00,admin,2023-11-01 08:00:00
+V002,Business,5678 Furniture Blvd,,Dallas,TX,75201,USA,Yes,admin,2023-11-02 09:00:00,jsmith,2024-01-10 10:00:00
+V003,Business,789 Supply Street,Floor 3,London,,EC1A 1BB,GBR,Yes,admin,2023-11-03 10:00:00,mjones,2024-01-12 11:00:00
+V004,Business,321 Print Lane,Building B,Manchester,,M1 1AD,GBR,Yes,admin,2023-11-05 11:00:00,rbaker,2024-01-15 09:00:00
+V005,Business,456 Industrial Way,,Houston,TX,77002,USA,Yes,admin,2023-11-08 08:30:00,swhite,2024-01-18 10:00:00
+V006,Business,999 Tech Park Ave,Unit 205,Toronto,ON,M5H 2N2,CAN,Yes,admin,2023-11-10 09:30:00,tgreen,2024-01-20 11:30:00
+V007,Business,147 Office Plaza,Suite 500,New York,NY,10001,USA,Yes,admin,2023-11-12 10:30:00,kbrown,2024-01-22 14:00:00
+V008,Business,852 Electronics Row,,Los Angeles,CA,90001,USA,Yes,admin,2023-11-15 11:00:00,admin,2024-01-25 15:00:00
+V009,Business,369 Commerce Street,2nd Floor,Paris,,75001,FRA,Yes,admin,2023-11-18 08:45:00,mjones,2024-01-28 16:00:00
+V010,Business,741 Trade Center,Tower A,Singapore,,048624,SGP,Yes,admin,2023-11-20 09:15:00,admin,2024-02-01 10:00:00

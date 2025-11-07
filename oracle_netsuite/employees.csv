@@ -1,0 +1,11 @@
+employee_id,employee_number,first_name,last_name,email,phone,job_title,department,location_id,supervisor_id,hire_date,is_active,purchase_approval_limit,can_approve_po
+501,EMP-001,Sarah,Johnson,sarah.johnson@company.com,555-1001,Procurement Manager,Procurement,201,,2020-03-15,TRUE,50000.00,TRUE
+502,EMP-002,Michael,Chen,michael.chen@company.com,555-1002,Senior Buyer,Procurement,201,501,2021-06-01,TRUE,25000.00,TRUE
+503,EMP-003,Emily,Rodriguez,emily.rodriguez@company.com,555-1003,Purchasing Agent,Procurement,201,501,2022-01-10,TRUE,10000.00,TRUE
+504,EMP-004,David,Thompson,david.thompson@company.com,555-1004,IT Procurement Specialist,IT,201,501,2021-09-20,TRUE,15000.00,TRUE
+505,EMP-005,Jessica,Williams,jessica.williams@company.com,555-1005,Finance Director,Finance,201,,2019-05-12,TRUE,100000.00,TRUE
+506,EMP-006,Robert,Martinez,robert.martinez@company.com,555-1006,Operations Manager,Operations,202,,2020-11-03,TRUE,30000.00,TRUE
+507,EMP-007,Amanda,Brown,amanda.brown@company.com,555-1007,Purchasing Coordinator,Procurement,202,506,2022-07-15,TRUE,5000.00,FALSE
+508,EMP-008,James,Davis,james.davis@company.com,555-1008,Supply Chain Analyst,Supply Chain,203,,2021-04-22,TRUE,20000.00,TRUE
+509,EMP-009,Lisa,Anderson,lisa.anderson@company.com,555-1009,Warehouse Manager,Logistics,203,508,2022-02-28,TRUE,15000.00,TRUE
+510,EMP-010,Christopher,Taylor,christopher.taylor@company.com,555-1010,Receiving Clerk,Logistics,203,509,2023-01-10,TRUE,0.00,FALSE

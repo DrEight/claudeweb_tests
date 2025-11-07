@@ -1,0 +1,11 @@
+location_id,location_name,location_code,location_type,address_line1,address_line2,city,state,postal_code,country,phone,is_active,timezone,default_currency
+201,Headquarters,LOC-HQ,Main Office,100 Corporate Center Dr,Suite 500,Chicago,IL,60601,USA,555-2001,TRUE,America/Chicago,USD
+202,East Coast Distribution Center,LOC-ECDC,Warehouse,250 Logistics Boulevard,,Newark,NJ,07102,USA,555-2002,TRUE,America/New_York,USD
+203,West Coast Warehouse,LOC-WCWH,Warehouse,500 Industrial Way,Building A,Los Angeles,CA,90001,USA,555-2003,TRUE,America/Los_Angeles,USD
+204,London Office,LOC-LON,Branch Office,75 Business Square,,London,,EC2M 4YP,UK,+44-20-5555-2004,TRUE,Europe/London,GBP
+205,Toronto Branch,LOC-TOR,Branch Office,88 King Street West,Floor 10,Toronto,ON,M5K 1A1,Canada,+1-416-555-2005,TRUE,America/Toronto,CAD
+206,Manufacturing Plant,LOC-MFG1,Manufacturing,1200 Factory Road,,Detroit,MI,48201,USA,555-2006,TRUE,America/Detroit,USD
+207,R&D Center,LOC-RND,Research Facility,350 Innovation Drive,Campus B,Boston,MA,02101,USA,555-2007,TRUE,America/New_York,USD
+208,Regional Office - Southwest,LOC-SW,Regional Office,425 Commerce Street,Suite 300,Dallas,TX,75201,USA,555-2008,TRUE,America/Chicago,USD
+209,Customer Service Center,LOC-CSC,Call Center,600 Service Avenue,,Phoenix,AZ,85001,USA,555-2009,TRUE,America/Phoenix,USD
+210,Retail Store - Downtown,LOC-RET1,Retail,125 Main Street,,Seattle,WA,98101,USA,555-2010,TRUE,America/Los_Angeles,USD

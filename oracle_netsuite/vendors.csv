@@ -1,0 +1,11 @@
+vendor_id,vendor_name,vendor_code,tax_id,email,phone,address_line1,address_line2,city,state,postal_code,country,payment_terms,currency,credit_limit,is_active,created_date
+101,Office Solutions Inc,VEN-001,12-3456789,contact@officesolutions.com,555-0101,123 Business Park Dr,Suite 100,Chicago,IL,60601,USA,Net 30,USD,50000.00,TRUE,2023-01-10
+102,Tech Hardware Supply,VEN-002,98-7654321,sales@techhardware.com,555-0102,456 Technology Blvd,,San Jose,CA,95110,USA,Net 45,USD,100000.00,TRUE,2023-02-15
+103,European Marketing Co,VEN-003,EU123456789,info@euromarketing.eu,+44-20-1234-5678,789 London Road,,London,,SW1A 1AA,UK,Net 60,EUR,75000.00,TRUE,2023-03-20
+104,Global Manufacturing Ltd,VEN-004,GB987654321,orders@globalmfg.co.uk,+44-161-555-0104,321 Industrial Estate,Unit 5,Manchester,,M1 1AA,UK,Net 30,GBP,120000.00,TRUE,2023-04-05
+105,Modern Furniture Design,VEN-005,34-5678901,contact@modernfurniture.com,555-0105,567 Design Avenue,,New York,NY,10001,USA,Net 45,USD,60000.00,TRUE,2023-05-12
+106,Scientific Equipment Corp,VEN-006,45-6789012,sales@scientificequip.com,555-0106,890 Research Parkway,Building C,Boston,MA,02101,USA,Net 30,USD,90000.00,TRUE,2023-06-18
+107,Paper Products Wholesale,VEN-007,56-7890123,info@paperproducts.com,555-0107,234 Commerce Street,,Portland,OR,97201,USA,Net 15,USD,30000.00,TRUE,2023-07-22
+108,Software Licensing Group,VEN-008,67-8901234,licensing@softwaregroup.com,555-0108,678 Digital Plaza,Floor 12,Seattle,WA,98101,USA,Net 60,USD,150000.00,TRUE,2023-08-30
+109,Industrial Supplies Direct,VEN-009,78-9012345,orders@industrialsupplies.com,555-0109,901 Factory Road,,Detroit,MI,48201,USA,Net 30,USD,80000.00,TRUE,2023-09-14
+110,Green Cleaning Products,VEN-010,89-0123456,contact@greencleaning.com,555-0110,135 Eco Way,Suite 200,San Francisco,CA,94102,USA,Net 45,USD,40000.00,TRUE,2023-10-08

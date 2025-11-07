@@ -1,0 +1,11 @@
+item_id,item_name,item_code,item_type,description,primary_vendor_id,unit_of_measure,cost_estimate,standard_price,reorder_point,preferred_stock_level,tax_schedule,is_active,category,created_date
+1001,HP LaserJet Printer,ITM-HP-LJ-001,Inventory Item,HP LaserJet Pro M404n Monochrome Printer,101,EA,750.00,1200.00,10,25,Taxable,TRUE,Office Equipment,2023-01-15
+1002,Printer Paper - Case,ITM-PPR-001,Inventory Item,Letter Size 20lb Paper 10 Reams per Case,101,CS,20.00,35.00,100,500,Taxable,TRUE,Office Supplies,2023-01-15
+1003,Office Desk Chairs,ITM-CHR-001,Inventory Item,Ergonomic Office Chair with Lumbar Support,105,EA,200.00,350.00,20,50,Taxable,TRUE,Furniture,2023-02-01
+1004,Dell Laptop - i7,ITM-DLL-I7-001,Inventory Item,Dell Latitude 5520 i7 16GB 512GB SSD,102,EA,1100.00,1800.00,5,20,Taxable,TRUE,Computer Hardware,2023-02-10
+1005,USB-C Docking Station,ITM-DKS-001,Inventory Item,Universal USB-C Docking Station Dual Monitor,102,EA,130.00,220.00,15,40,Taxable,TRUE,Computer Accessories,2023-02-10
+1006,Marketing Brochures,ITM-MKT-BRC-001,Inventory Item,Custom 8.5x11 Tri-fold Brochures Full Color,103,PC,1.20,2.50,1000,5000,Taxable,TRUE,Marketing Materials,2023-03-05
+1007,Trade Show Banner,ITM-BNR-001,Inventory Item,Retractable Banner Stand 33x80 inches,103,EA,180.00,320.00,5,15,Taxable,TRUE,Marketing Materials,2023-03-05
+1008,Adobe Creative Cloud License,ITM-ADB-CC-001,Service,Adobe Creative Cloud All Apps Annual License,108,LIC,450.00,600.00,0,0,Taxable,TRUE,Software,2023-04-01
+1009,Steel Raw Material,ITM-STL-001,Inventory Item,Cold Rolled Steel Sheet 4x8 feet 16 gauge,104,KG,12.00,20.00,500,2000,Taxable,TRUE,Raw Materials,2023-05-01
+1010,Industrial Lubricant,ITM-LUB-001,Inventory Item,High Performance Industrial Lubricant 5L,109,LT,25.00,45.00,100,300,Taxable,TRUE,Manufacturing Supplies,2023-05-15
